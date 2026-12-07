@@ -297,7 +297,7 @@ fig1 <- ggplot(fig1_df, aes(x = Shock, y = pct, color = Land)) +
   ) +
   plot_theme
 
-ggsave("figures/fig1_wash_tenure_effects.png", fig1, width = 8, height = 5, dpi = 300)
+ggsave("figures/01_wash_population_growth.png", fig1, width = 8, height = 5, dpi = 300)
 
 # Shared cohort data for figures 2 & 4
 cohort_df <- iom_dtm_clean %>%
@@ -330,7 +330,7 @@ fig2 <- ggplot(fig2_df, aes(x = Round, y = pct_open, color = r1_land)) +
   ) +
   plot_theme
 
-ggsave("figures/fig2_camp_survival_tenure.png", fig2, width = 8, height = 4.8, dpi = 300)
+ggsave("figures/fig2_camp_survival.png", fig2, width = 8, height = 4.8, dpi = 300)
 
 #------------------------------------------------------------------------------
 # Figure 3: aid infrastructure volatility: consecutive WASH additions
@@ -360,7 +360,7 @@ fig3 <- ggplot(fig3_df, aes(x = factor(Round), y = n_signed, fill = Direction)) 
   ) +
   plot_theme
 
-ggsave("figures/fig3_wash_volatility.png", fig3, width = 8, height = 4.8, dpi = 300)
+ggsave("figures/03_wash_volatility.png", fig3, width = 8, height = 4.8, dpi = 300)
 
 #------------------------------------------------------------------------------
 # Figure 4: presence of camp management by land tenure
@@ -382,4 +382,4 @@ fig4 <- ggplot(fig4_df, aes(x = Round, y = pct_cma, color = r1_land)) +
   ) +
   plot_theme
 
-ggsave("figures/fig4_cma_coverage_tenure.png", fig4, width = 8, height = 4.8, dpi = 300)
+ggsave("figures/04_cma_presence.png", fig4, width = 8, height = 4.8, dpi = 300)
