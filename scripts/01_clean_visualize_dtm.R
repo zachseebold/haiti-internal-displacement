@@ -19,7 +19,7 @@ library(writexl)
 plot_theme <- theme_minimal(base_size = 13) +
   theme(
     plot.title = element_text(face = "bold", size = 16),
-    plot.subtitle = element_text(size = 11),
+    plot.subtitle = element_text(size = 9),
     axis.title = element_text(face = "bold"),
     legend.title = element_text(face = "bold"),
     panel.grid.minor = element_blank()
